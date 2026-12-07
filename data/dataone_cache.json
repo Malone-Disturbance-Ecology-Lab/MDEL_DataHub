@@ -1,5 +1,5 @@
 {
-  "retrieved": "2026-11-30",
+  "retrieved": "2026-12-07",
   "source": "DataONE CN Solr index; portal urn:uuid:58c95f86-8417-4e05-b9b1-c62c96eff575",
   "records": [
     {
@@ -214,59 +214,6 @@
       "doi": "10.5063/JQ0ZDM"
     },
     {
-      "id": "doi:10.5063/F1FF3QS3",
-      "node": "urn:node:KNB",
-      "title": "Gaps in Network Infrastructure limit our understanding of biogenic methane emissions in the United States",
-      "authors": [
-        "Sparkle Malone"
-      ],
-      "pubDate": "2021-09-25",
-      "begin": "2010-01-01",
-      "end": "2020-12-31",
-      "bbox": {
-        "west": -168.4138,
-        "south": 17.9396,
-        "east": -65.7734,
-        "north": 68.1333
-      },
-      "keywords": [
-        "representativeness",
-        "DAYMET",
-        "Climate Space"
-      ],
-      "variables": ["cluster", "distance", "lcc", "DAYMET_prcp", "DAYMET_tmin", "DAYMET_tmax", "DAYMET_tmean", "DAYMET_vpd"],
-      "abstract": "Using multidimensional scaling and a cluster analysis, the US was divided into 10 clusters that were distributed across temperature and wetness gradients (2010-2020). We evaluated the distance to the medoid condition within each cluster. This dataset includes the representative analysis for the US, excluding the locations of EC tower sites, which cannot be provided due to privacy concerns for a small subset of towers. Evaluating the strengths and limitations of existing measurement infrastructure is critical for strategic augmentation to provide the most valuable information toward reducing uncertainties in future large-scale budget estimations. To accurately understand the impact of climate and land cover change on biogenic CH4 emissions, we need a long-term, calibrated, and strategic continental-scale CH4 observatory network. Current gaps in existing measurement infrastructure limit our ability to capture the spatial and temporal variations of biogenic CH4 fluxes and therefore limit our ability to predict future CH4 emissions. Maps of potential CH4 emissions require land cover classification targeted at land cover types like wetlands that are important sources of CH4 to the atmosphere. Aquatic ecosystems like streams and lakes as well as coastal ecosystems are significant and variable sources of CH4 not well studied on a long-term basis. Through our analysis using climate, land cover, and location variables, we have identified priority areas to enhance research infrastructure to provide a more complete understanding of the CH4 flux potential of ecosystem types in the US. For EC tower locations, distance to the medoid coverage was lacking for clusters Na, W, and Nb, and currently clusters Na, W, Eb, and Nb are substantially under sampled. All aquatic sites are under sampled within each cluster. An enhanced network would allow for us to monitor both the response of CH4 fluxes to climate and land use change as well as the impact of future policy interventions and mitigation strategies.",
-      "doi": "10.5063/F1FF3QS3"
-    },
-    {
-      "id": "https://pasta.lternet.edu/package/metadata/eml/edi/1150/2",
-      "node": "urn:node:EDI",
-      "title": "Chamber measurements of carbon dioxide (CO2) and methane (CH4) in Everglades following Hurricane Irma: 2017 - 2019",
-      "authors": [
-        "Sparkle L Malone",
-        "Steve F Oberbauer"
-      ],
-      "pubDate": "2022-06-29",
-      "begin": "2017-01-01",
-      "end": "2019-01-01",
-      "bbox": {
-        "west": -81.5185,
-        "south": 24.8496,
-        "east": -80.3889,
-        "north": 25.8896
-      },
-      "keywords": [
-        "net ecosystem exchange",
-        "ecosystem respiration",
-        "methane emissions",
-        "greenhouse carbon balance",
-        "gross ecosystem exchange"
-      ],
-      "variables": ["Date", "Slough", "Plot", "Trt", "NEE", "GEE", "Reco", "Methane_L", "Methane_D", "GCB", "PAR", "T_Air", "T_Water", "Water_Level", "TSE", "Substrate", "Treatment", "Dry_Mass", "Fresh_Mass", "F_Methane", "F_carbonDioxide", "Water"],
-      "abstract": "On September 9, 2017, highwinds from Hurricane Irma impacted the Florida Everglades. With 24 hours of heavy rain along with strong winds and storm surge, the storm caused higher than normal water levels, wind-induced defoliation, uprooting of plants and soil disturbance in Everglades short-stature freshwater wetlands. The hurricane redistributed short-stature vegetation into dead mats in Everglades National Park. The high post-storm water levels saturated many of these dead mats, slowing decomposition and increasing their persistence on the landscape. In this study, we measure carbon dioxide (CO2) and methane (CH4) fluxes at dead mats and compared them to the ridge and slough of freshwater marsh and to the marl prairie.",
-      "doi": null
-    },
-    {
       "id": "https://pasta.lternet.edu/package/metadata/eml/edi/1786/1",
       "node": "urn:node:EDI",
       "title": "Sea-level rise and freshwater management are reshaping coastal ecosystems in the Florida Everglades",
@@ -392,6 +339,59 @@
       "doi": null
     },
     {
+      "id": "doi:10.5063/F1FF3QS3",
+      "node": "urn:node:KNB",
+      "title": "Gaps in Network Infrastructure limit our understanding of biogenic methane emissions in the United States",
+      "authors": [
+        "Sparkle Malone"
+      ],
+      "pubDate": "2021-09-25",
+      "begin": "2010-01-01",
+      "end": "2020-12-31",
+      "bbox": {
+        "west": -168.4138,
+        "south": 17.9396,
+        "east": -65.7734,
+        "north": 68.1333
+      },
+      "keywords": [
+        "representativeness",
+        "DAYMET",
+        "Climate Space"
+      ],
+      "variables": ["cluster", "distance", "lcc", "DAYMET_prcp", "DAYMET_tmin", "DAYMET_tmax", "DAYMET_tmean", "DAYMET_vpd"],
+      "abstract": "Using multidimensional scaling and a cluster analysis, the US was divided into 10 clusters that were distributed across temperature and wetness gradients (2010-2020). We evaluated the distance to the medoid condition within each cluster. This dataset includes the representative analysis for the US, excluding the locations of EC tower sites, which cannot be provided due to privacy concerns for a small subset of towers. Evaluating the strengths and limitations of existing measurement infrastructure is critical for strategic augmentation to provide the most valuable information toward reducing uncertainties in future large-scale budget estimations. To accurately understand the impact of climate and land cover change on biogenic CH4 emissions, we need a long-term, calibrated, and strategic continental-scale CH4 observatory network. Current gaps in existing measurement infrastructure limit our ability to capture the spatial and temporal variations of biogenic CH4 fluxes and therefore limit our ability to predict future CH4 emissions. Maps of potential CH4 emissions require land cover classification targeted at land cover types like wetlands that are important sources of CH4 to the atmosphere. Aquatic ecosystems like streams and lakes as well as coastal ecosystems are significant and variable sources of CH4 not well studied on a long-term basis. Through our analysis using climate, land cover, and location variables, we have identified priority areas to enhance research infrastructure to provide a more complete understanding of the CH4 flux potential of ecosystem types in the US. For EC tower locations, distance to the medoid coverage was lacking for clusters Na, W, and Nb, and currently clusters Na, W, Eb, and Nb are substantially under sampled. All aquatic sites are under sampled within each cluster. An enhanced network would allow for us to monitor both the response of CH4 fluxes to climate and land use change as well as the impact of future policy interventions and mitigation strategies.",
+      "doi": "10.5063/F1FF3QS3"
+    },
+    {
+      "id": "https://pasta.lternet.edu/package/metadata/eml/edi/1150/2",
+      "node": "urn:node:EDI",
+      "title": "Chamber measurements of carbon dioxide (CO2) and methane (CH4) in Everglades following Hurricane Irma: 2017 - 2019",
+      "authors": [
+        "Sparkle L Malone",
+        "Steve F Oberbauer"
+      ],
+      "pubDate": "2022-06-29",
+      "begin": "2017-01-01",
+      "end": "2019-01-01",
+      "bbox": {
+        "west": -81.5185,
+        "south": 24.8496,
+        "east": -80.3889,
+        "north": 25.8896
+      },
+      "keywords": [
+        "net ecosystem exchange",
+        "ecosystem respiration",
+        "methane emissions",
+        "greenhouse carbon balance",
+        "gross ecosystem exchange"
+      ],
+      "variables": ["Date", "Slough", "Plot", "Trt", "NEE", "GEE", "Reco", "Methane_L", "Methane_D", "GCB", "PAR", "T_Air", "T_Water", "Water_Level", "TSE", "Substrate", "Treatment", "Dry_Mass", "Fresh_Mass", "F_Methane", "F_carbonDioxide", "Water"],
+      "abstract": "On September 9, 2017, highwinds from Hurricane Irma impacted the Florida Everglades. With 24 hours of heavy rain along with strong winds and storm surge, the storm caused higher than normal water levels, wind-induced defoliation, uprooting of plants and soil disturbance in Everglades short-stature freshwater wetlands. The hurricane redistributed short-stature vegetation into dead mats in Everglades National Park. The high post-storm water levels saturated many of these dead mats, slowing decomposition and increasing their persistence on the landscape. In this study, we measure carbon dioxide (CO2) and methane (CH4) fluxes at dead mats and compared them to the ridge and slough of freshwater marsh and to the marl prairie.",
+      "doi": null
+    },
+    {
       "id": "https://pasta.lternet.edu/package/metadata/eml/edi/1953/1",
       "node": "urn:node:EDI",
       "title": "Fire in the Everglades, 1978-2023",
@@ -462,44 +462,6 @@
       "doi": null
     },
     {
-      "id": "https://pasta.lternet.edu/package/metadata/eml/edi/2369/3",
-      "node": "urn:node:EDI",
-      "title": "Benchmark dataset for comparing eddy covariance measurements and gradient flux calculations across 47 National Ecological Observatory Network (NEON) flux towers, August 2021 - August 2026",
-      "authors": [
-        "Sparkle L Malone",
-        "Ankur R Desai",
-        "Jonathan D Gewirtzman",
-        "Camilo Rey-Sanchez",
-        "Samuel A Jurado",
-        "Kyle Brook Delwiche",
-        "Angel Chen",
-        "David Edwin Reed",
-        "Christopher R Florian",
-        "Cove S Sturtevant",
-        "Jaclyn Hatala Matthes",
-        "Roisin Commane"
-      ],
-      "pubDate": "2026-11-24",
-      "begin": "2021-08-01",
-      "end": "2026-08-31",
-      "bbox": {
-        "west": -156.6194,
-        "south": 17.9696,
-        "east": -66.8687,
-        "north": 71.2824
-      },
-      "keywords": [
-        "H2O",
-        "CH4",
-        "Ecosystem Fluxes",
-        "Micrometerology",
-        "CO2"
-      ],
-      "variables": ["canopyHeight_m", "MeasurementHeight_m_A", "TowerPosition_A", "Site", "DistZaxsDisp", "DistZaxsGrndOfst", "TowerPosition_B", "MeasurementHeight_m_B", "Max1_Tower_Position", "Max2_Tower_Position", "dLevelsAminusB", "EVI.mean", "EVI.sd", "EVI.years", "NDVI.mean", "NDVI.sd", "NDVI.years", "LAI.mean", "LAI.sd", "LAI.years", "PRI.mean", "PRI.sd", "PRI.years", "CHM.mean", "CHM.sd", "CHM.years", "SAVI.mean", "SAVI.sd", "SAVI.years", "Cutoff05-CVH"],
-      "abstract": "Gradient-flux (GF) approaches present an important chance to expand ecosystem-atmosphere observations beyond the gases routinely measured using eddy covariance (EC) alone. We developed a dataset to explore when and where gradient-flux approaches work across diverse ecosystems. We utilized standardized observations from 47 terrestrial sites within the National Ecological Observatory Network (NEON) to develop this continental benchmark dataset for evaluating the performance of three GF approaches, the modified Bowen ratio (MBR), aerodynamic (AE), and wind-profile (WP) methods, against co-located EC measurements of CO2 and H2O. This multi-site benchmark dataset comprises EC and GF fluxes by method and sampling height pair, along with corresponding micrometeorological data. Additional data include: storage fluxes, gradient-flux ensembles, site-level canopy complexity and metadata for tower geometry and sensor heights, ustar thresholds, metadata for validation sites, site canopy attributes, site concentration profiles, and site sampling height pairs.",
-      "doi": null
-    },
-    {
       "id": "https://pasta.lternet.edu/package/metadata/eml/edi/2369/2",
       "node": "urn:node:EDI",
       "title": "Benchmark dataset for comparing eddy covariance measurements and gradient flux calculations across 47 National Ecological Observatory Network (NEON) flux towers, August 2021 - June 2024",
@@ -520,6 +482,44 @@
       "pubDate": "2026-11-05",
       "begin": "2021-08-01",
       "end": "2024-06-30",
+      "bbox": {
+        "west": -156.6194,
+        "south": 17.9696,
+        "east": -66.8687,
+        "north": 71.2824
+      },
+      "keywords": [
+        "H2O",
+        "CH4",
+        "Ecosystem Fluxes",
+        "Micrometerology",
+        "CO2"
+      ],
+      "variables": ["canopyHeight_m", "MeasurementHeight_m_A", "TowerPosition_A", "Site", "DistZaxsDisp", "DistZaxsGrndOfst", "TowerPosition_B", "MeasurementHeight_m_B", "Max1_Tower_Position", "Max2_Tower_Position", "dLevelsAminusB", "EVI.mean", "EVI.sd", "EVI.years", "NDVI.mean", "NDVI.sd", "NDVI.years", "LAI.mean", "LAI.sd", "LAI.years", "PRI.mean", "PRI.sd", "PRI.years", "CHM.mean", "CHM.sd", "CHM.years", "SAVI.mean", "SAVI.sd", "SAVI.years", "Cutoff05-CVH"],
+      "abstract": "Gradient-flux (GF) approaches present an important chance to expand ecosystem-atmosphere observations beyond the gases routinely measured using eddy covariance (EC) alone. We developed a dataset to explore when and where gradient-flux approaches work across diverse ecosystems. We utilized standardized observations from 47 terrestrial sites within the National Ecological Observatory Network (NEON) to develop this continental benchmark dataset for evaluating the performance of three GF approaches, the modified Bowen ratio (MBR), aerodynamic (AE), and wind-profile (WP) methods, against co-located EC measurements of CO2 and H2O. This multi-site benchmark dataset comprises EC and GF fluxes by method and sampling height pair, along with corresponding micrometeorological data. Additional data include: storage fluxes, gradient-flux ensembles, site-level canopy complexity and metadata for tower geometry and sensor heights, ustar thresholds, metadata for validation sites, site canopy attributes, site concentration profiles, and site sampling height pairs.",
+      "doi": null
+    },
+    {
+      "id": "https://pasta.lternet.edu/package/metadata/eml/edi/2369/3",
+      "node": "urn:node:EDI",
+      "title": "Benchmark dataset for comparing eddy covariance measurements and gradient flux calculations across 47 National Ecological Observatory Network (NEON) flux towers, August 2021 - August 2026",
+      "authors": [
+        "Sparkle L Malone",
+        "Ankur R Desai",
+        "Jonathan D Gewirtzman",
+        "Camilo Rey-Sanchez",
+        "Samuel A Jurado",
+        "Kyle Brook Delwiche",
+        "Angel Chen",
+        "David Edwin Reed",
+        "Christopher R Florian",
+        "Cove S Sturtevant",
+        "Jaclyn Hatala Matthes",
+        "Roisin Commane"
+      ],
+      "pubDate": "2026-11-24",
+      "begin": "2021-08-01",
+      "end": "2026-08-31",
       "bbox": {
         "west": -156.6194,
         "south": 17.9696,
