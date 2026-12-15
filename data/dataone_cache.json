@@ -1,5 +1,5 @@
 {
-  "retrieved": "2026-12-07",
+  "retrieved": "2026-12-15",
   "source": "DataONE CN Solr index; portal urn:uuid:58c95f86-8417-4e05-b9b1-c62c96eff575",
   "records": [
     {
@@ -462,44 +462,6 @@
       "doi": null
     },
     {
-      "id": "https://pasta.lternet.edu/package/metadata/eml/edi/2369/2",
-      "node": "urn:node:EDI",
-      "title": "Benchmark dataset for comparing eddy covariance measurements and gradient flux calculations across 47 National Ecological Observatory Network (NEON) flux towers, August 2021 - June 2024",
-      "authors": [
-        "Sparkle L Malone",
-        "Ankur R Desai",
-        "Jonathan D Gewirtzman",
-        "Camilo Rey-Sanchez",
-        "Samuel A Jurado",
-        "Kyle Brook Delwiche",
-        "Angel Chen",
-        "David Edwin Reed",
-        "Christopher R Florian",
-        "Cove S Sturtevant",
-        "Jaclyn Hatala Matthes",
-        "Roisin Commane"
-      ],
-      "pubDate": "2026-11-05",
-      "begin": "2021-08-01",
-      "end": "2024-06-30",
-      "bbox": {
-        "west": -156.6194,
-        "south": 17.9696,
-        "east": -66.8687,
-        "north": 71.2824
-      },
-      "keywords": [
-        "H2O",
-        "CH4",
-        "Ecosystem Fluxes",
-        "Micrometerology",
-        "CO2"
-      ],
-      "variables": ["canopyHeight_m", "MeasurementHeight_m_A", "TowerPosition_A", "Site", "DistZaxsDisp", "DistZaxsGrndOfst", "TowerPosition_B", "MeasurementHeight_m_B", "Max1_Tower_Position", "Max2_Tower_Position", "dLevelsAminusB", "EVI.mean", "EVI.sd", "EVI.years", "NDVI.mean", "NDVI.sd", "NDVI.years", "LAI.mean", "LAI.sd", "LAI.years", "PRI.mean", "PRI.sd", "PRI.years", "CHM.mean", "CHM.sd", "CHM.years", "SAVI.mean", "SAVI.sd", "SAVI.years", "Cutoff05-CVH"],
-      "abstract": "Gradient-flux (GF) approaches present an important chance to expand ecosystem-atmosphere observations beyond the gases routinely measured using eddy covariance (EC) alone. We developed a dataset to explore when and where gradient-flux approaches work across diverse ecosystems. We utilized standardized observations from 47 terrestrial sites within the National Ecological Observatory Network (NEON) to develop this continental benchmark dataset for evaluating the performance of three GF approaches, the modified Bowen ratio (MBR), aerodynamic (AE), and wind-profile (WP) methods, against co-located EC measurements of CO2 and H2O. This multi-site benchmark dataset comprises EC and GF fluxes by method and sampling height pair, along with corresponding micrometeorological data. Additional data include: storage fluxes, gradient-flux ensembles, site-level canopy complexity and metadata for tower geometry and sensor heights, ustar thresholds, metadata for validation sites, site canopy attributes, site concentration profiles, and site sampling height pairs.",
-      "doi": null
-    },
-    {
       "id": "https://pasta.lternet.edu/package/metadata/eml/edi/2369/3",
       "node": "urn:node:EDI",
       "title": "Benchmark dataset for comparing eddy covariance measurements and gradient flux calculations across 47 National Ecological Observatory Network (NEON) flux towers, August 2021 - August 2026",
@@ -520,6 +482,44 @@
       "pubDate": "2026-11-24",
       "begin": "2021-08-01",
       "end": "2026-08-31",
+      "bbox": {
+        "west": -156.6194,
+        "south": 17.9696,
+        "east": -66.8687,
+        "north": 71.2824
+      },
+      "keywords": [
+        "H2O",
+        "CH4",
+        "Ecosystem Fluxes",
+        "Micrometerology",
+        "CO2"
+      ],
+      "variables": ["canopyHeight_m", "MeasurementHeight_m_A", "TowerPosition_A", "Site", "DistZaxsDisp", "DistZaxsGrndOfst", "TowerPosition_B", "MeasurementHeight_m_B", "Max1_Tower_Position", "Max2_Tower_Position", "dLevelsAminusB", "EVI.mean", "EVI.sd", "EVI.years", "NDVI.mean", "NDVI.sd", "NDVI.years", "LAI.mean", "LAI.sd", "LAI.years", "PRI.mean", "PRI.sd", "PRI.years", "CHM.mean", "CHM.sd", "CHM.years", "SAVI.mean", "SAVI.sd", "SAVI.years", "Cutoff05-CVH"],
+      "abstract": "Gradient-flux (GF) approaches present an important chance to expand ecosystem-atmosphere observations beyond the gases routinely measured using eddy covariance (EC) alone. We developed a dataset to explore when and where gradient-flux approaches work across diverse ecosystems. We utilized standardized observations from 47 terrestrial sites within the National Ecological Observatory Network (NEON) to develop this continental benchmark dataset for evaluating the performance of three GF approaches, the modified Bowen ratio (MBR), aerodynamic (AE), and wind-profile (WP) methods, against co-located EC measurements of CO2 and H2O. This multi-site benchmark dataset comprises EC and GF fluxes by method and sampling height pair, along with corresponding micrometeorological data. Additional data include: storage fluxes, gradient-flux ensembles, site-level canopy complexity and metadata for tower geometry and sensor heights, ustar thresholds, metadata for validation sites, site canopy attributes, site concentration profiles, and site sampling height pairs.",
+      "doi": null
+    },
+    {
+      "id": "https://pasta.lternet.edu/package/metadata/eml/edi/2369/2",
+      "node": "urn:node:EDI",
+      "title": "Benchmark dataset for comparing eddy covariance measurements and gradient flux calculations across 47 National Ecological Observatory Network (NEON) flux towers, August 2021 - June 2024",
+      "authors": [
+        "Sparkle L Malone",
+        "Ankur R Desai",
+        "Jonathan D Gewirtzman",
+        "Camilo Rey-Sanchez",
+        "Samuel A Jurado",
+        "Kyle Brook Delwiche",
+        "Angel Chen",
+        "David Edwin Reed",
+        "Christopher R Florian",
+        "Cove S Sturtevant",
+        "Jaclyn Hatala Matthes",
+        "Roisin Commane"
+      ],
+      "pubDate": "2026-11-05",
+      "begin": "2021-08-01",
+      "end": "2024-06-30",
       "bbox": {
         "west": -156.6194,
         "south": 17.9696,
